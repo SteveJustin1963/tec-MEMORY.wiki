@@ -1,6 +1,6 @@
  
 
-1. **Magnetic Core Memory**: Magnetic Core Memory is a historic computer memory technology that was widely used in the mid-20th century. It is an early form of random-access memory (RAM) that uses tiny magnetic rings, or cores, to store binary data. While it has been largely replaced by modern semiconductor-based memory technologies like DRAM (Dynamic Random-Access Memory) and NAND flash, it is still worth exploring due to its unique characteristics and historical significance.
+**Magnetic Core Memory**: Magnetic Core Memory is a historic computer memory technology that was widely used in the mid-20th century. It is an early form of random-access memory (RAM) that uses tiny magnetic rings, or cores, to store binary data. While it has been largely replaced by modern semiconductor-based memory technologies like DRAM (Dynamic Random-Access Memory) and NAND flash, it is still worth exploring due to its unique characteristics and historical significance.
 
 Here's an overview of how magnetic core memory works and its key features:
 
